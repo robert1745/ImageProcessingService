@@ -1,5 +1,6 @@
 # Image Processing Service
 
+inspiration : https://roadmap.sh/projects/image-processing-service
 ## Overview
 
 Enterprise-grade image processing API service built with Node.js and Express. Provides secure image upload, transformation, and management capabilities with JWT authentication and comprehensive validation.
